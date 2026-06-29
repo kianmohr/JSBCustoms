@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+# Block crawlers from form submissions and assets
+Disallow: /assets/
+
+Sitemap: https://jsbcustoms.com.au/sitemap.xml
